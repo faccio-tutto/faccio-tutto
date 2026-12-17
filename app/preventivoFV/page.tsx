@@ -176,7 +176,7 @@ const PvEstimator: FC = () => {
           { id: "bat7", brand: "Dyness", modello: "Powerbox G2", capacityKwh: 10.24, price: 1700.00 }, 
           { id: "bat8", brand: "SMA", modello: "Home storage", capacityKwh: 3.28, price: 1350.00 }, 
           { id: "bat9", brand: "Zucchetti Easy power - all in one", modello: "HV ZBT 5K HTR", capacityKwh: 5.12, price: 1540.00 }, 
-          { id: "bat10", brand: "Zucchetti ZCS Azzurro", modello: "LV ZSX5000 S", capacityKwh: 5.12, price: 990.00 }, 
+          { id: "bat10", brand: "Zucchetti ZCS Azzurro", modello: "LV ZSX5000 S", capacityKwh: 5.12, price: 1140.00 }, 
           { id: "bat11", brand: "WECO", modello: "5K0 SMART", capacityKwh: 5.12, price: 1550.00 }, 
           { id: "bat12", brand: "CanadianSolar", modello: "EP CUBE", capacityKwh: 5.12, price: 1300.00 },
           { id: "bat13", brand: "Haier", modello: "MB01F0M00", capacityKwh: 5.00, price: 2200.00 },
